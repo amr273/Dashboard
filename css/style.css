@@ -1239,6 +1239,13 @@ h1::before {
   top: 0;
 }
 
+@media (max-width:767px) {
+  .files-page .files-stats {
+    position: static;
+  }
+
+}
+
 .files-page .files-stats .icon {
   width: 40px;
   height: 40px;
@@ -1398,10 +1405,20 @@ h1::before {
   opacity: 0;
   transition: .3s;
 }
+
+@media (max-width: 767px) {
+  .info-content p {
+    left: -160px;
+    top: -110px;
+    width: 200px;
+    z-index: 100;
+  }
+}
+
 .info-content p::after {
   content: '';
   position: absolute;
-  border-width: 10px ;
+  border-width: 10px;
   border-style: solid;
   border-color: #eee transparent transparent transparent;
   bottom: -19px;
@@ -1416,8 +1433,13 @@ h1::before {
 
 .plans-page .plan ul li .help {
   color: var(--grey-color);
-  /* margin-left: auto; */
   cursor: pointer;
+}
+
+@media (max-width:767px) {
+  .plans-page .plan span {
+    font-size: 13px;
+  }
 }
 
 /* End Plans Page */
